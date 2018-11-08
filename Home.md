@@ -8,7 +8,7 @@
 	webdriver.driver = appium
 
 	# Appears at the top of the reports
-	serenity.project.name = Appium for Android Native App with Serenity Screenplay 
+	serenity.project.name = Appium for Android Native App
 
 	# Android CAPS  
 	appium.platformName = ANDROID
@@ -84,5 +84,5 @@ The amount in parallel we must set in `<threadCount>x</threadCount>` with x is t
 4. Command execution
 
 ```
-		mvn clean verify
+	mvn clean verify
 ```
